@@ -16,7 +16,7 @@ Users can also use the marketplace to buy and sell items and services. This prov
 
 BAM also targets businesses that offer housing-related services such as moving companies, plumbers, electricians, handymen, real estate agents, apartment management companies advertising vacancies, and private landlords. 
 
-## Admin
+## Administrator
 
 Admins are responsible for adding new information to the page of each neighborhood, managing users' accounts, receiving users' reports of incorrect/out-dated information, moderating forums, marketplace, and services pages, and verifying business accounts. Admins ensure the platform remains up-to-date and relevant to its users.
 
@@ -34,3 +34,19 @@ Users can choose a specific NYC neighborhood, view information of the neighborho
 * As a user, I want to be able to view the latest news and events related to a neighborhood on the forum, so that I can stay up to date on what's happening in the area.
 * As a user, I want to be able to report incorrect (out-dated) information about a certain neighborhood.
 * As a user, I want to be able to access the marketplace and services page of the neighborhood.
+
+## Account Registration - User, Businesses
+
+## Using the Forum of each Neighborhood - User
+
+## Using the Marketplace of each Neighborhood - User
+
+## Using the services page for each Neighborhood - Users, Businesses
+
+## User Management - Administrator
+
+## Business Management - Administrator
+
+## Neighborhood Management - Administrator
+
+## Moderate Posts - Administrator
