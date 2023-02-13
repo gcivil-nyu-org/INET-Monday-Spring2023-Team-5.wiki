@@ -1,9 +1,6 @@
 # Context Diagram
 
-![HLCD](https://user-images.githubusercontent.com/25265451/218372299-2b959dca-0f6b-4b4b-aad3-d2ebbe3f4995.png)
-
 ![HLCD](https://user-images.githubusercontent.com/25265451/218596338-67b3ea98-c124-4723-ad20-aa67e3befbdd.jpg)
-
 
 # User Persona
 
