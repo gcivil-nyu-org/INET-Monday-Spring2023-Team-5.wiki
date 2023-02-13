@@ -2,7 +2,7 @@
 
 ![HLCD](https://user-images.githubusercontent.com/25265451/218372299-2b959dca-0f6b-4b4b-aad3-d2ebbe3f4995.png)
 
-# User Personas
+# User Persona
 
 ## User
 
@@ -22,7 +22,7 @@ Admins are responsible for adding new information to the page of each neighborho
 
 # Epics
 
-## Searching, Viewing, and rating a Neighborhood - User
+## Searching, Viewing, and Rating a Neighborhood - User
 
 Users can choose a specific NYC neighborhood, view information of the neighborhood, see neighborhood reviews from other users, rate the neighborhood, and access the various neighborhood pages (Forum, Marketplace, Services Page).
 
@@ -37,11 +37,11 @@ Users can choose a specific NYC neighborhood, view information of the neighborho
 
 ## Account Registration - User, Businesses
 
-## Using the Forum of each Neighborhood - User
+## Using the Forums of each Neighborhood - User
 
-## Using the Marketplace of each Neighborhood - User
+## Using the Marketplace page of each Neighborhood - User
 
-## Using the services page for each Neighborhood - Users, Businesses
+## Using the Services page for each Neighborhood - Users, Businesses
 
 ## User Management - Administrator
 
