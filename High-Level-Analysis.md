@@ -35,20 +35,20 @@ Users can choose a specific NYC neighborhood, view information of the neighborho
 * As a user, I want to be able to report incorrect (out-dated) information about a certain neighborhood.
 * As a user, I want to be able to access the marketplace and services page of the neighborhood.
 
-## Account Registration - User, Businesses
+## Register/Login Accounts - User, Businesses
 
-## Using the Forums of each Neighborhood - User
+## Use the Forums of each Neighborhood - User
 
-## Using the Marketplace page of each Neighborhood - User
+## Use the Marketplace page of each Neighborhood - User
 
-## Using the Services page for each Neighborhood - Users, Businesses
+## Use the Services page for each Neighborhood - Users, Businesses
 
 ## Add Business Advertisements - Businesses
 
-## User Management - Administrator
+## Manage Users - Administrator
 
-## Business Management - Administrator
+## Manage Businesses - Administrator
 
-## Neighborhood Management - Administrator
+## Manage Neighborhood - Administrator
 
 ## Moderate Posts - Administrator
