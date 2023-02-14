@@ -22,7 +22,7 @@ Admins are responsible for adding new information to the page of each neighborho
 
 # Epics
 
-## Searching, Viewing, and Rating a Neighborhood - User
+## Search, View, and Rate a Neighborhood - User
 
 Users can choose a specific NYC neighborhood, view information of the neighborhood, see neighborhood reviews from other users, rate the neighborhood, and access the various neighborhood pages (Forum, Marketplace, Services Page).
 
