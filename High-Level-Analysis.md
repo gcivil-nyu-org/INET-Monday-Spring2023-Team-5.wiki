@@ -36,6 +36,10 @@ Users can choose a specific NYC neighborhood, view information of the neighborho
 * As a user, I want to be able to access the marketplace and services page of the neighborhood.
 
 ## Register/Login Accounts - User, Businesses
+* As a user, I want to be able to create a new account.
+* As a user, I want to be able to login to my account using the correct email and password.
+* As a Business user I want to be able to create a business account.
+* As a business user, I want to be able to login to my business account.
 
 ## Use the Forums of each Neighborhood - User
 
